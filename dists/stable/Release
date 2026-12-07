@@ -1,24 +1,24 @@
 Architectures: arm64
 Codename: stable
 Components: main
-Date: Thu, 03 Dec 2026 02:19:14 +0000
+Date: Mon, 07 Dec 2026 13:22:10 +0000
 Description: ZeroCD Custom Raspberry Pi Kernel
 Label: zerocd-kernel
 Origin: ZeroCD Kernel
 Suite: stable
 MD5Sum:
- 8cebc9bad077d9c554a9ff573fec06d3              197 Release
- bd3af9f67563730e329b26a6be6dae9a             4392 main/binary-arm64/Packages
- a11b2c7cc16d39aec141514cd562f6e0             1735 main/binary-arm64/Packages.gz
+ 3be840b8c4acb37ec07756c40c0432dd              197 Release
+ edb166dc4c5ce83ca879f1a61b2d9f56             4392 main/binary-arm64/Packages
+ baf88109a4e94bd12015b97870803531             1740 main/binary-arm64/Packages.gz
 SHA1:
- f644198fbf53d5fc1684da529349b7eff801a4e8              197 Release
- 955f0a3d53cc6638f4313f1b602ef457bb66dc13             4392 main/binary-arm64/Packages
- 545f0d12a9508fa9079ed778eb92ae8651a5226a             1735 main/binary-arm64/Packages.gz
+ 8251d904bdfbd365cd263e6eef78134891211332              197 Release
+ 01ab5e4a8a71129d90a81676403cea4b1a3f8ce9             4392 main/binary-arm64/Packages
+ d5af9208ba18baa8add543b66851653c4bdffd45             1740 main/binary-arm64/Packages.gz
 SHA256:
- 577488beb12e4beac94f3665562ee71824389785b81eeb2d1b382f7119237f93              197 Release
- 4d18e367b63e763f66e1c8d81d0ee9c5fef06c35a9cc61fc1701339b5545461b             4392 main/binary-arm64/Packages
- f23f03b887eb6a799947d2a28b7902856a87e1ea24e33d89074f899ffb96f01d             1735 main/binary-arm64/Packages.gz
+ 144e5bf21259168ae70ea8403581281bdf4faeb85a52d890984f020ae477e1c3              197 Release
+ d8f22acfdb7735ff38c36dc86d9a08347a4ecd5cac620a797d61cf77741a0d73             4392 main/binary-arm64/Packages
+ 91fbbf048dd0333a0a41308f4e695d04dda95ea040cc798868f8488f1816c227             1740 main/binary-arm64/Packages.gz
 SHA512:
- 09c618c95232d38ea035589c0eeeda0fbe510ba32e598906c2cf05f0b313b3e9c75b4d75f5c3c82371105154d8d3eac0104631b9f8033d926baf0c1d9a83d71f              197 Release
- 14d671d6dfddf47cf239f994bd7786be80057af268e035d8d3c2cd9092318d3200af8e9236bf82d2f59d43fc05cc8a22ad6532611fa371062f168cf42fa3e3b1             4392 main/binary-arm64/Packages
- 09fb5c6d41f709f449079060ce0a2d2c203da133ca105f32e79504d89bb53ef0c5e058dadf78d9899cacd9ddf449a5babb918c1926400c0ca68e3a0cef82b764             1735 main/binary-arm64/Packages.gz
+ 400d979f3c1b66ef90c9afa3e5f8b07da38880b549dcb29e4e33ff6109c5e31218376f22348eb4785b0abbb96917217e0ef610f78d656ba262e9e52586ef2a2f              197 Release
+ c3da7558aa09bd1dce69b3a9edb80f2a72cd470ed0f654ad150f31ec03c2f6d0d5f1eb60d9492311f6c9b616f79d1de79e07487dc153a15ea4bd4e1fc6430e74             4392 main/binary-arm64/Packages
+ 50db48b6ef733b02ce744087190ae5a6f51268f0bc1a900f9bed6f68e31114fab446dbcb730b4cd79b93a9abbf7208cc19ba2302f25b3bb335b7d7aad464d6f1             1740 main/binary-arm64/Packages.gz
