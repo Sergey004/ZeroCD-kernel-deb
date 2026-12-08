@@ -4,40 +4,40 @@ Hash: SHA512
 Architectures: arm64
 Codename: stable
 Components: main
-Date: Mon, 07 Dec 2026 13:22:10 +0000
+Date: Tue, 08 Dec 2026 14:30:55 +0000
 Description: ZeroCD Custom Raspberry Pi Kernel
 Label: zerocd-kernel
 Origin: ZeroCD Kernel
 Suite: stable
 MD5Sum:
- 3be840b8c4acb37ec07756c40c0432dd              197 Release
- edb166dc4c5ce83ca879f1a61b2d9f56             4392 main/binary-arm64/Packages
- baf88109a4e94bd12015b97870803531             1740 main/binary-arm64/Packages.gz
+ 28de3bbb5e71b87505e2c6bd2f51a8d0              197 Release
+ 4f636478f10de079e9066e43fb0e42be             4392 main/binary-arm64/Packages
+ ad4b502ca4c0604a21b00e06b46c0108             1736 main/binary-arm64/Packages.gz
 SHA1:
- 8251d904bdfbd365cd263e6eef78134891211332              197 Release
- 01ab5e4a8a71129d90a81676403cea4b1a3f8ce9             4392 main/binary-arm64/Packages
- d5af9208ba18baa8add543b66851653c4bdffd45             1740 main/binary-arm64/Packages.gz
+ ab82f55b26c7bb91f61f83451634e096177ec036              197 Release
+ 62be2bda4e8e8d6b5b1b6e4716c23b3de20b1fc3             4392 main/binary-arm64/Packages
+ a56d6f530b2c5c005fafd9d9f3c5a227724ed3f4             1736 main/binary-arm64/Packages.gz
 SHA256:
- 144e5bf21259168ae70ea8403581281bdf4faeb85a52d890984f020ae477e1c3              197 Release
- d8f22acfdb7735ff38c36dc86d9a08347a4ecd5cac620a797d61cf77741a0d73             4392 main/binary-arm64/Packages
- 91fbbf048dd0333a0a41308f4e695d04dda95ea040cc798868f8488f1816c227             1740 main/binary-arm64/Packages.gz
+ 69a16a9fc969760264310ef355321c7221d4b4d26ee8c9378112bf233063b5c6              197 Release
+ a43b648f606d3643acf999fd6243270964bfabc15e1038a0f853479be0d0fe8c             4392 main/binary-arm64/Packages
+ f0d9a37f948ee657d04172cc7f6a7a95d6075ba67917fb79c157d584ee5c5985             1736 main/binary-arm64/Packages.gz
 SHA512:
- 400d979f3c1b66ef90c9afa3e5f8b07da38880b549dcb29e4e33ff6109c5e31218376f22348eb4785b0abbb96917217e0ef610f78d656ba262e9e52586ef2a2f              197 Release
- c3da7558aa09bd1dce69b3a9edb80f2a72cd470ed0f654ad150f31ec03c2f6d0d5f1eb60d9492311f6c9b616f79d1de79e07487dc153a15ea4bd4e1fc6430e74             4392 main/binary-arm64/Packages
- 50db48b6ef733b02ce744087190ae5a6f51268f0bc1a900f9bed6f68e31114fab446dbcb730b4cd79b93a9abbf7208cc19ba2302f25b3bb335b7d7aad464d6f1             1740 main/binary-arm64/Packages.gz
+ d9451e39915d47f86d9b9d81aadeb9180fe972c12e1d3519c849ec6a6ed1d11b5dc7105b792623cfacaf4eac95330c31168c679c6a674efde8df49eb395eab59              197 Release
+ 46946c75638c1f9e2f0d2e2e154c86bd54e6a74c89be2be9732877a88bcef0d5de594455ee8984ce2d68be215ab23035c3633d17f907d6fadb5fa37b4a10c24b             4392 main/binary-arm64/Packages
+ da58573f296735d2e3b2148a4726e204db3efa70d82faf4f65988c1b100879f65c9ee43b48d227d3944a0199d5f2ae4e5428d36677fdba2edbe89958c8fd0d57             1736 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEETxuky6dLcjSyeqW0vCk8QQCrblQFAmsWswIACgkQvCk8QQCr
-blRwvBAArjB7Bb4eJdQiPIfoE4ac5HUSAmvt5IVGB60BpjKnmxzDqaZwLxrTNist
-H2lWFIyXMqm46v71Ye89xm4wizb9Y9ioMHHquFn9pW84cyFFBuMYjlZusapTL6Ve
-zqzPVZZWqBCIQNsFTRYCHf1IybA/pXId6tGqJQLAw8DydhYNCZsZ94QvOx0nLiMn
-zEYY8MlLEXdp2fkXPiy4/JBV1YBJT+RRqcxXcuExBUY6Gm0UtfY0KptOHGYPFVAj
-QxJDn+4PaLrcv1r5UFTe47rPJOvuUb4keXvO2eeTqQhxJMhU3W2BpaokrTFRK2Cx
-vi6fwuyb3iRuY9CNDn9jk0WezmXZm3itzAg5QQK+LI8RwbHqis8G1vcteHmOD+91
-eBsIcg3eZCOIoFZnJO+QYaaRgJr7T2vg7PsnJH+8bwvk6XPTBtuvkWyVo+OM5nTQ
-nQYPyQV7+QWzLNmLnShx8Wd8ovPOlO0ipW79J1+o5XhuouZN2YzUJ7xHAXc2v7JL
-lfLNT5bD3WeX+DuQPiqVEH6SlcOjg59Cw5zg8578jFgMb/b+ShoxWvgGpD8XhOM2
-gpWFJ6m8qC6Ksnu6ZLfvj25PQIRuTJ76QeAgudb9KY8DSEgpZcDM3lEmoWtTf1Ox
-g0tWVk1nO01wcg+6waLsKLxgluCRzx4+vxEfV+0XHK2i0ARfJX8=
-=WxFc
+iQIzBAEBCgAdFiEETxuky6dLcjSyeqW0vCk8QQCrblQFAmsYFJ8ACgkQvCk8QQCr
+blRw4BAAvSLgr/Sp86w/7KT5viZz3QMINcoe3p3IUDaddhKsI/MBnjQC5nWqh5ow
+/e98knwyv9biJ+SKsQ+PgHp98gHDNk/57svdqwLQqV7MHQPM+DnxC1aH/SEb0sGl
+WsR0aWVbJdhTjdhjDQtRvikpuB8/l96QT50+i7OYJuYj5tkLdbK8Q7II53YWXeG/
+B+MdqCIWDh2NnPPyG/d8XcP4op3JU2+6VC3qj4I2264tRt06Flj8m2HxJzC2S3I0
+vaLPTftvXUOtYibGF17vAHTEdWKSPtuyUAl7HJ5xQpVeugV8xllwWXRXtsAXD+JF
+zcTc1RKFG4+IswIOtV8uGwNJuo/qI1fVSVQ70AdvP4RApHkuaGaI4hhzQ9urmioy
+ATX3d3EHgYYkagGL0M7nfIULxtnvpW6pLCyKOJaLJWWeEu+bsVQwewtI4AIGTDXX
+GaeLlM6pfIpjCi38zxpWks6UrP/zycndeBORbSyTeCEh1k+uiJYQaYOsngfEbT/z
+YffVUyabhc1NZ+teSAvXMfiDZ1NlZUHjn8kD2439CZAaII7FGNC8K3p/lUvKpZiW
+ppeZXj5/7AO4P/gpCAagaKQL0Z+8fuXfZHNtz3e7LMYGkXBNppuI+w/V3tu/RU1f
+etN5qOJ0UZjsL6JoeKPzdcYqbZI+rS1htmtg3eIHYIDforRv4uQ=
+=7AU4
 -----END PGP SIGNATURE-----
